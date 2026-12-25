@@ -251,6 +251,11 @@ p.sub{text-align:center;color:#7A8AA8;font-size:13px;margin-bottom:16px;}
 .stamp{position:absolute;font-size:44px;animation:stampFly 1s ease-out forwards;}
 @keyframes stampFly{0%{transform:translateY(0) scale(.4) rotate(0);opacity:1;}60%{transform:translateY(-140px) scale(1.3) rotate(15deg);opacity:1;}100%{transform:translateY(-220px) scale(1) rotate(-10deg);opacity:0;}}
 </style>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#ff8fab">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
 </head>
 <body>
 <div id="screen-splash" class="splash-screen" onclick="skipSplash()">
@@ -2211,5 +2216,6 @@ initSplash();
   }catch(e){}
 })();
 </script>
+  <script>if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }</script>
 </body>
 </html>
